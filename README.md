@@ -49,8 +49,8 @@ Early research and repository setup. Manufacturer-specific decoding rules are no
 
 Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting code, code samples or manufacturer information. Do not publish private customer data, full sensitive serials, credentials or confidential documents.
 
-## Licensing
+## Licensing and commercial use
 
-The original reference database material in `database/` is licensed **CC BY-NC-SA 4.0**. Commercial use requires separate permission. See [DATA-LICENSE.md](DATA-LICENSE.md) for scope, exclusions and important limitations.
+The original reference database material in `database/` is licensed **CC BY-NC-SA 4.0**. Commercial use of covered material requires separate permission. See [DATA-LICENSE.md](DATA-LICENSE.md) and [COMMERCIAL-USE-POLICY.md](COMMERCIAL-USE-POLICY.md).
 
 The Android application and other software source code are **not yet assigned a license**; do not assume they share the database license. Third-party standards, manufacturer documents, trademarks and external datasets retain their own rights and terms.
