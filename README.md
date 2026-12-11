@@ -51,4 +51,6 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting code, code samp
 
 ## Licensing
 
-Licensing for application code and the reference dataset will be decided separately and documented before contributions are broadly solicited. Until then, do not assume that repository content is licensed for unrestricted reuse.
+The original reference database material in `database/` is licensed **CC BY-NC-SA 4.0**. Commercial use requires separate permission. See [DATA-LICENSE.md](DATA-LICENSE.md) for scope, exclusions and important limitations.
+
+The Android application and other software source code are **not yet assigned a license**; do not assume they share the database license. Third-party standards, manufacturer documents, trademarks and external datasets retain their own rights and terms.
