@@ -40,4 +40,8 @@ Do not submit passwords, API keys, private contact details, customer records, co
 
 ## Licensing
 
-The project has not yet finalized separate licenses for application code and reference data. By opening a pull request, do not assume that you have granted rights beyond what GitHub's contribution and repository terms already provide. A clear license policy will be added before accepting broad external contributions.
+The original reference database material in `database/` is intended to be distributed under CC BY-NC-SA 4.0; see [DATA-LICENSE.md](DATA-LICENSE.md). This does not cover third-party documents, standards, photographs, trademarks or data unless the project has the necessary rights.
+
+Before submitting material, confirm that you created it or have permission to contribute it under the applicable project license. Identify any third-party material and its license. Do not submit content copied from a source whose terms prohibit this use. A pull request alone does not change the license of material you do not own.
+
+The application source-code license is still undecided and will be documented separately. A future contributor agreement or explicit contribution declaration may be introduced before accepting substantial database contributions.
