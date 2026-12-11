@@ -1,0 +1,55 @@
+{
+  "source_id": "gb-t-34014-2017",
+  "title": "汽车动力蓄电池编码规则 / Coding regulation for automotive traction battery",
+  "publisher": "Standardization Administration of China (SAC) / State Administration for Market Regulation",
+  "source_type": "standard",
+  "source_url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=60E981B01DE41613119F9C788AE3EAE4",
+  "document_identifier": "GB/T 34014-2017",
+  "publication_date": "2017-07-12",
+  "revision": null,
+  "accessed_on": "2026-12-11",
+  "language": ["zh-CN", "en"],
+  "scope": [
+    "Chinese national standard for coding automotive traction battery packs, modules and cells.",
+    "Official registry metadata only; the full normative text and tables must be checked before implementing detailed parsing rules."
+  ],
+  "supports": [
+    "The standard identifier is GB/T 34014-2017.",
+    "The official registry currently lists the standard as current.",
+    "The registry lists publication date 2017-07-12 and implementation date 2018-02-01.",
+    "The official record notes Amendment No. 1."
+  ],
+  "limitations": [
+    "This registry page does not expose the complete standard text in the retrieved content.",
+    "Do not infer exact field tables, date-character mappings or 19-character recoding details from this metadata page alone.",
+    "Applicability to stationary ESS cells sold outside automotive traction-battery traceability regimes is not established by this record."
+  ],
+  "verification": {
+    "status": "verified_official_registry",
+    "checked_against": [
+      "Official SAC national standards registry page, opened 2026-12-11."
+    ],
+    "notes": [
+      "Registry lines show standard number, title, current status, publication and implementation dates, and a note indicating Amendment No. 1.",
+      "The original standard page and the amendment status page are separate source records."
+    ]
+  },
+  "rights": {
+    "material_origin": "standard_body",
+    "rights_holder": "Relevant Chinese standards publishing/administrative bodies; exact reproduction terms require review.",
+    "license_or_basis": "Official standard registry metadata; no redistribution license for the full standard text has been established.",
+    "license_url": null,
+    "commercial_use": "permission_required",
+    "redistribution": "link_or_citation_only",
+    "status": "pending_review",
+    "permission_reference": null,
+    "third_party_components": [],
+    "notes": [
+      "Store bibliographic metadata and link only. Do not copy the full standard, tables, figures or scans into the repository without confirming applicable rights and permissions.",
+      "This restriction concerns the standard document and protected expression; independently established facts require separate legal analysis."
+    ]
+  },
+  "notes": [
+    "Official source URL: https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=60E981B01DE41613119F9C788AE3EAE4"
+  ]
+}
