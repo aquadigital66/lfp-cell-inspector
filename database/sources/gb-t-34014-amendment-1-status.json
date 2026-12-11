@@ -1,0 +1,52 @@
+{
+  "source_id": "gb-t-34014-amendment-1-status",
+  "title": "汽车动力蓄电池编码规则《第1号修改单》 / Amendment No. 1 to GB/T 34014-2017 — official status record",
+  "publisher": "Standardization Administration of China (SAC) / State Administration for Market Regulation",
+  "source_type": "regulatory_record",
+  "source_url": "https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=3B33CCA4D7FDAEEBE06397BE0A0AFC50",
+  "document_identifier": "Amendment No. 1 to GB/T 34014-2017",
+  "publication_date": "2026-01-28",
+  "revision": "No. 1 amendment; official registry status record",
+  "accessed_on": "2026-12-11",
+  "language": ["zh-CN"],
+  "scope": [
+    "Official national standards information service record for the amendment associated with GB/T 34014-2017."
+  ],
+  "supports": [
+    "The official record identifies Amendment No. 1 to GB/T 34014-2017.",
+    "The record lists 2026-01-28 as publication date and 2026-08-01 as implementation date.",
+    "The record identifies the National Technical Committee for Automotive Standardization as the coordinating body and China Automotive Technology and Research Center Co., Ltd. as the principal drafting organization."
+  ],
+  "limitations": [
+    "The retrieved page is a status/project record, not the amendment's complete normative text.",
+    "It does not establish which code fields, tables or parsing rules were changed.",
+    "Do not implement any alleged amendment-specific rule until the published amendment text is obtained and checked."
+  ],
+  "verification": {
+    "status": "verified_official_registry",
+    "checked_against": [
+      "Official SAC national standards information service amendment record, opened 2026-12-11."
+    ],
+    "notes": [
+      "The registry page shows the amendment title, standard identifier, publication date and implementation date.",
+      "A separate search result also lists the base standard as current and notes Amendment No. 1."
+    ]
+  },
+  "rights": {
+    "material_origin": "standard_body",
+    "rights_holder": "Relevant Chinese standards publishing/administrative bodies; exact reproduction terms require review.",
+    "license_or_basis": "Official registry status metadata; no license for reproducing the amendment text has been established.",
+    "license_url": null,
+    "commercial_use": "permission_required",
+    "redistribution": "link_or_citation_only",
+    "status": "pending_review",
+    "permission_reference": null,
+    "third_party_components": [],
+    "notes": [
+      "Keep only metadata and a link. Do not redistribute the amendment document or substantial excerpts without confirming applicable terms."
+    ]
+  },
+  "notes": [
+    "This source confirms timing/status metadata, not the amendment's technical content."
+  ]
+}
