@@ -1,0 +1,63 @@
+{
+  "source_id": "eve-lf105-pbri-d06-01-rev-d-2022",
+  "title": "LF105 Product Specification, PBRI-LF105-D06-01, Version D",
+  "publisher": "EVE Power Co., Ltd. (湖北亿纬动力有限公司)",
+  "source_type": "manufacturer_datasheet",
+  "source_url": "https://www.rcscomponents.kiev.ua/datasheets/PBRI-LF105-D06-01-2022-1.pdf",
+  "document_identifier": "PBRI-LF105-D06-01",
+  "publication_date": "2022-11-08",
+  "revision": "Version D",
+  "accessed_on": "2026-12-11",
+  "language": ["en", "zh-CN"],
+  "scope": [
+    "EVE Power LF105 prismatic LFP cell product specification.",
+    "Section 7.2, pages 28-29, describes the traceability QR code and GB/T 34014-2017 field mapping for LF105."
+  ],
+  "supports": [
+    "The document identifies the manufacturer code X1-X3 as 04Q.",
+    "The document maps X4 product types as C for cell, M for module and P for power battery pack.",
+    "The document maps X5 to B for the LFP positive active-material chemistry.",
+    "The document maps LF105 specification code X6-X7 to 65.",
+    "The document labels X8-X14 as traceability information, X15-X17 as production date code and X18-X24 as serial number."
+  ],
+  "limitations": [
+    "This is a specific LF105 document/version; do not generalize its X6-X7 value to other EVE models.",
+    "This does not establish EVE mappings for LF280K, LF280N, MB31, LF304 or other models.",
+    "The PDF is marked '-EVE Power CO., Ltd. Confidential Proprietary-'.",
+    "The URL is a third-party mirror, not an EVE-controlled hosting domain; the document itself identifies EVE as publisher.",
+    "A code mapping does not establish authenticity, grade, remaining capacity, internal resistance or state of health."
+  ],
+  "verification": {
+    "status": "public_copy_checked",
+    "checked_against": [
+      "Publicly accessible PDF mirror; title page and Section 7.2 checked on 2026-12-11."
+    ],
+    "notes": [
+      "Title page identifies EVE Power Co., Ltd., LF105, document number PBRI-LF105-D06-01, Version D and Nov. 2022.",
+      "Section 7.2 explicitly lists 04Q, C/M/P, B and LF105 code 65 at PDF text lines corresponding to printed page 28.",
+      "Because the copy is hosted by a third party and marked confidential/proprietary, seek a current public EVE-hosted version or written permission before redistributing or reproducing document content."
+    ]
+  },
+  "rights": {
+    "material_origin": "manufacturer",
+    "rights_holder": "EVE Power Co., Ltd.",
+    "license_or_basis": "Manufacturer document marked 'Confidential Proprietary'; no public redistribution license or project permission identified.",
+    "license_url": null,
+    "commercial_use": "permission_required",
+    "redistribution": "link_or_citation_only",
+    "status": "restricted",
+    "permission_reference": null,
+    "third_party_components": [
+      "Third-party hosting mirror: rcscomponents.kiev.ua"
+    ],
+    "notes": [
+      "Do not commit or package the PDF, screenshots, diagrams or substantial copied passages.",
+      "Use bibliographic citation and link only unless EVE grants permission or an authorized public release with reuse terms is found.",
+      "This source-rights classification applies to the document. The underlying code values/facts should be assessed separately and not automatically treated as exclusively owned by the document publisher."
+    ]
+  },
+  "notes": [
+    "The document's traceability section is Section 7.2, printed page 28.",
+    "This card records what the document states; it does not by itself grant rights to reproduce the document."
+  ]
+}
