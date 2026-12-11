@@ -7,7 +7,7 @@ Planned areas:
 - `manufacturers/` — manufacturer identities and source records.
 - `cell_models/` — documented model information.
 - `code_formats/` — versioned decoder profiles.
-- `sources/` — bibliographic and rights metadata for source materials.
+- `sources/` — bibliographic and rights metadata for source materials. Initial source-card schema and records for GB/T 34014-2017, Amendment No. 1 status metadata, and the EVE LF105 Rev D datasheet are now present. See [sources/README.md](sources/README.md).
 - `schemas/` — machine-readable data contracts.
 
 ## Required record discipline
