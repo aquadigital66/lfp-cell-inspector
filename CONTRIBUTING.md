@@ -38,10 +38,10 @@ A pull request is not automatically accepted as fact. Maintainers may request be
 
 Do not submit passwords, API keys, private contact details, customer records, confidential factory documents or complete serials where disclosure is not authorized.
 
-## Licensing
+## Licensing and commercial use
 
-The original reference database material in `database/` is intended to be distributed under CC BY-NC-SA 4.0; see [DATA-LICENSE.md](DATA-LICENSE.md). This does not cover third-party documents, standards, photographs, trademarks or data unless the project has the necessary rights.
+The original reference database material in `database/` is intended to be distributed under CC BY-NC-SA 4.0; see [DATA-LICENSE.md](DATA-LICENSE.md). The project's intended commercial-use approach is described in [COMMERCIAL-USE-POLICY.md](COMMERCIAL-USE-POLICY.md).
 
-Before submitting material, confirm that you created it or have permission to contribute it under the applicable project license. Identify any third-party material and its license. Do not submit content copied from a source whose terms prohibit this use. A pull request alone does not change the license of material you do not own.
+This license does not cover third-party documents, standards, photographs, trademarks or data unless the project has the necessary rights. Before submitting material, confirm that you created it or have permission to contribute it under the applicable project license. Identify any third-party material and its license. Do not submit content copied from a source whose terms prohibit this use. A pull request alone does not change the license of material you do not own.
 
 The application source-code license is still undecided and will be documented separately. A future contributor agreement or explicit contribution declaration may be introduced before accepting substantial database contributions.
