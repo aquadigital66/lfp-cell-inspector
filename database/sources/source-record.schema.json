@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/aquadigital66/lfp-cell-inspector/blob/main/database/sources/source-record.schema.json",
+  "title": "LFP Cell Inspector source record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["source_id", "title", "publisher", "source_type", "source_url", "accessed_on", "scope", "verification", "rights"],
+  "properties": {
+    "source_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$"},
+    "title": {"type": "string", "minLength": 1},
+    "publisher": {"type": "string", "minLength": 1},
+    "source_type": {"enum": ["standard", "manufacturer_datasheet", "manufacturer_confirmation", "regulatory_record", "technical_paper", "test_report", "community_source", "other"]},
+    "source_url": {"type": ["string", "null"], "format": "uri"},
+    "document_identifier": {"type": ["string", "null"]},
+    "publication_date": {"type": ["string", "null"], "format": "date"},
+    "revision": {"type": ["string", "null"]},
+    "accessed_on": {"type": "string", "format": "date"},
+    "language": {"type": "array", "items": {"type": "string"}},
+    "scope": {"type": "array", "items": {"type": "string"}},
+    "supports": {"type": "array", "items": {"type": "string"}},
+    "limitations": {"type": "array", "items": {"type": "string"}},
+    "verification": {
+      "type": "object",
+      "required": ["status", "checked_against"],
+      "properties": {
+        "status": {"enum": ["verified_primary_source", "verified_official_registry", "public_copy_checked", "secondary_only", "not_checked", "conflicting"]},
+        "checked_against": {"type": "array", "items": {"type": "string"}},
+        "notes": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "rights": {
+      "type": "object",
+      "required": ["material_origin", "rights_holder", "license_or_basis", "commercial_use", "redistribution", "status"],
+      "properties": {
+        "material_origin": {"enum": ["project_created", "contributor_created", "manufacturer", "standard_body", "third_party", "public_fact_or_data", "mixed", "unknown"]},
+        "rights_holder": {"type": ["string", "null"]},
+        "license_or_basis": {"type": "string", "minLength": 1},
+        "license_url": {"type": ["string", "null"], "format": "uri"},
+        "commercial_use": {"enum": ["permitted", "prohibited_without_separate_permission", "permission_required", "not_applicable_unprotected_fact", "unknown"]},
+        "redistribution": {"enum": ["redistribution_permitted", "link_or_citation_only", "do_not_redistribute", "quarantined_pending_review", "unknown"]},
+        "status": {"enum": ["cleared", "restricted", "pending_review", "unclear"]},
+        "permission_reference": {"type": ["string", "null"]},
+        "third_party_components": {"type": "array", "items": {"type": "string"}},
+        "notes": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "notes": {"type": "array", "items": {"type": "string"}}
+  }
+}
